@@ -11,6 +11,7 @@
 // //从pack.rs中加载模块pack
 // pub mod control;
 // pub mod trait1;
+pub mod lifetime;
 // pub mod test;
 // pub mod closures;
 // mod iterator;

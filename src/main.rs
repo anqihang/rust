@@ -6,12 +6,14 @@ mod study;
 use study::concurrent;
 // use study::control as Control;// as 重命名
 // use study::trait1;
+use study::lifetime;
 // use study::test::test::tests;
-fn main(){
+fn main() {
     // study::variable::main();
     // control::main();
     // Control::main();
     // trait1::main();
+    // lifetime::main();
     // tests::it_works();
-    concurrent::concurrent::channel();
+    // concurrent::concurrent::channel();
 }
