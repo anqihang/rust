@@ -13,7 +13,7 @@ fn main() {
     generate_workout(simulated_user_specified_value, simulated_random_number);
 }
 fn generate_workout(intensity: u32, random_number: u32) {
-    // // 闭包,把代码存储在expensive_closure中，只执行一次，之后直接返回保存的值。 以 | 开始, num 指定的参数, 多个参数 ， 隔开
+    // // 闭包,把代码存储在expensive_closure中。 以 | 开始, num 指定的参数, 多个参数 ， 隔开
     // let expensive_closure = |num:u32| -> u32 {// 单行可省略{, 类型标注可以省略
     // 	println!("calculating slowly...");
     // 	thread::sleep(Duration::from_secs(2));

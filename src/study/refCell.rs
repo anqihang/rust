@@ -50,8 +50,8 @@ mod tests {
 
     impl Messenger for MockMessenger {
         fn send(&self, message: &str) {
-            self.sent_messages.borrow_mut().push(String::from(message));// borrow_mut获取可变应用vec
-            // 修改不可变引用 &self 所在上下文中的可变引用 sent_messages
+            self.sent_messages.borrow_mut().push(String::from(message)); // borrow_mut获取可变应用vec
+                                                                         // 修改不可变引用 &self 所在上下文中的可变引用 sent_messages
         }
     }
 
@@ -62,6 +62,6 @@ mod tests {
         let mut limit_tracker = LimitTracker::new(&mock_messenger, 100);
         limit_tracker.set_value(75);
 
-        assert_eq!(mock_messenger.sent_messages.borrow().len(), 1);//borrow 获取不可变引用
+        assert_eq!(mock_messenger.sent_messages.borrow().len(), 1); //borrow 获取不可变引用
     }
 }
